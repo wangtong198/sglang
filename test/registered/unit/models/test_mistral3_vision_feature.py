@@ -22,7 +22,7 @@ _Mistral3ConditionalGeneration = getattr(
 )
 from sglang.test.ci.ci_register import register_cpu_ci
 
-register_cpu_ci(est_time=10, suite="base-a-test-cpu")
+register_cpu_ci(est_time=29, suite="base-a-test-cpu")
 
 NUM_LAYERS = 4
 TOKENS = 3
